@@ -11,7 +11,7 @@ repo_name = "EO HyperSphere"
 edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Documentation Entrypoint" = "entrypoint.md" },
+  { "Documentation Entrypoint" = "index.md" },
 ]
 
 [project.theme]
